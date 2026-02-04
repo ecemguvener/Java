@@ -1,17 +1,19 @@
 class SwitchTester {
- public static void main(String args[]) {
-   int a = 4;
-   int b = 8;
-   switchExperiment(a, b);
-   System.out.println(((Object)a).getClass().getName());
-   System.out.println(((Object)b).getClass().getName());
- }
- public static void switchExperiment(int a, int b) {
+ public static void main(String args[]) { 
+   for (int a = 1; a<6; a++){
+   switchExperiment(a, a * a);
+   }
+   
+
+}
+public static void switchExperiment(int a, int b) {
    switch (a) {
      case 1:
        b -= 4;
+       break;
      case 2:
        b += 4;
+       break;
      case 3:
        b /= 4;
        break;
@@ -25,4 +27,3 @@ class SwitchTester {
  System.out.println("b is " + b);
  }
 }
-
